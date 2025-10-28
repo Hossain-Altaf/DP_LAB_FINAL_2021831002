@@ -1,0 +1,90 @@
+         Design Pattern Lab Final
+
+
+         Task 1: Identify Code Smells
+ 
+
+Code Smell-1:
+   *The code smell is in: "UI class"(in UI.java file), 
+                    
+   * The name of the code smell is: "Large Class" code smell which is in
+          Bloaters category ,when one class tries to do too many things.   
+                     
+   *This is a problem because: 
+in large class code smell ,there to many object and parameters in a class, that is why it is very hard to identify  any specific part of the code. Gradually the code becomes more bloated and there are so many methods and conditions that it is very impractical to make any changes if needed.In the UI class there are so many parameter , object,constructor that it is very difficult to undersatnd or read it. Which part does what its also an very serious concern because it is very difficult spot and find any specific part.
+              
+  
+Code Smell-2:
+     *The code smell is in: "actionPerformed method" (in UI class,UI.java file)
+
+     *The name of the code smell is: "Long Method" ,this code smell happens when a single method does too much, 
+
+     * It is a problem because:
+For this code smell the code becomes unreadable or untestable . One single method has so many things that to change or modify one thing is becomes more dificult.Here in actionPerformed method it holds loop and too many conditions which makes it more complex to read .
+
+Code Smell-3:
+     *The code smell is in: "Calculator class"(in Caluclator.java)
+
+     *The name of the code smell is :" Divergent Change", 
+
+     *It is a problem because:
+  when we want to change a single part of the code we have to change many part in the class.In calculator class there are many method and many logic that are similar type. So to change one condition it might appear that there need more places to change.
+
+
+
+Task 2: Identify Violated Design 
+       Principles/Patterns 
+ 
+
+ *The problem/scope I identified: Operation Logic in Calculator
+                                        Class
+    Files affected: Calculator.java, UI.java
+    Issue: The calculator operations are
+      implemented using long if-else chains in both 
+      calculateBiImpl() and calculateMono() methods. This violates the 
+      Open-Closed Principle as adding new operations requires
+      modifying existing code.
+
+ *The design pattern I am applying is :"Strategy Design Pattern"
+
+ *The refactored file names are:UI.java and calculator.java
+
+
+
+
+    Task 3: Implement a New Feature 
+
+
+  *The new features I implemented: ->I have Created separated files and 
+      class for each 
+      operations(multiplication,addition,subtraction....), because of 
+      this the whole project is now very easy to understand and very
+      easy to find out any feature
+     ->Also i have modified calculator.java and Ui.java files and make
+       them more clean,more sustainable more easy to read and modify,
+     ->I have used hash-map in the calculator operator so that the 
+        values can update and modify dynamicallyand the code becomes more fast
+ ->I have make the UI class more clean and fresh, the init() method now place all the buttons and 
+                                          positions more attractively for the users 
+                                        ->The logic's now become more clear and understandable in both calculator and UI class
+        
+
+ 
+   *The pattern I applied: "Strategy Design Pattern"
+                              >the reason for applying this pattern: It defines a family of algorithms and make them interchangeable. 
+                              >And users can choose algorithm at runtime. Also there are different ways to do same task.”               
+         
+
+
+
+       *Location of my applied feature: 'Calculator.java-->calculator class,calculator operator, calculateByImpl....', UI.java,  
+                                         AddOperation.java, MultiplyOperation.java, OperationStrategy.java,SquareOperation
+                                         (separate class and file for these--|)
+                                        in UI.java--> init() method
+                                         
+
+
+
+
+
+           
